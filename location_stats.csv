@@ -1,0 +1,6 @@
+location,total_calls,dropped_calls,average_signal,dropped_call_rate
+Zone_D,26,5,-82.73,19.23
+Zone_C,23,2,-84.16,8.7
+Zone_A,21,1,-84.01,4.76
+Zone_B,29,0,-84.1,0.0
+Zone_E,21,0,-84.98,0.0

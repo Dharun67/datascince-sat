@@ -1,0 +1,5 @@
+signal_quality,total_calls,dropped_calls,dropped_call_rate
+Excellent,14,1,7.14
+Fair,56,2,3.57
+Good,42,3,7.14
+Poor,8,2,25.0
